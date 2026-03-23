@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Color Palette */
+:root {
+  --dark-green: #556b2f;
+  --grey: #6c757d;
+  --black: #000000;
+  --white: #ffffff;
+}
+
+/* Reusable */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+
+.header {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 15px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  color: var(--white);
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.header a:hover {
+  color: var(--dark-green);
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("https://images.unsplash.com/photo-1622737133809-d95047b9e673?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2FsbHBhcGVyJTIwNGt8ZW58MHx8MHx8fDA%3D");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.6);
+  color: var(--white);
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  color: var(--grey);
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #6b8e23;
+}
+
+.footer {
+  background-color: var(--black);
+  color: var(--grey);
+  text-align: center;
+  padding: 20px 0;
+}
+.form-card {
+  max-width: 600px;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--dark-green);
+}
+
+/* Inputs */
+.custom-input {
+  border: 1px solid var(--grey);
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+/* Remove default Bootstrap glow */
+.custom-input:focus {
+  border-color: var(--dark-green);
+  box-shadow: 0 0 0 2px rgba(85, 107, 47, 0.2);
+  outline: none;
+}
+
+/* Labels */
+.form-label {
+  color: var(--black);
+  font-weight: 500;
+}
+
+/* Button */
+.submit-btn {
+  background-color: var(--dark-green);
+  color: var(--white);
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: var(--black);
+}
+
+
